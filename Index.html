@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Meu Marketplace - Protótipo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Mercado & Aluguel Livre</h1>
+    <p>Sua taxa de plataforma: <strong>10% por transação</strong></p>
+  </header>
+
+  <main class="container">
+    <!-- Formulário para o comerciante cadastrar produto -->
+    <section class="cadastro">
+      <h2>Cadastrar Novo Item (Área do Comerciante)</h2>
+      <input type="text" id="nome" placeholder="Nome do produto (ex: Furadeira)">
+      <select id="tipo">
+        <option value="Venda">Venda</option>
+        <option value="Aluguel (Diária)">Aluguel (Diária)</option>
+      </select>
+      <input type="number" id="preco" placeholder="Valor em R$ (ex: 100)">
+      <button onclick="adicionarProduto()">Publicar na Vitrine</button>
+    </section>
+
+    <!-- Vitrine onde os produtos aparecem -->
+    <section>
+      <h2>Produtos Disponíveis</h2>
+      <div id="vitrine" class="vitrine"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
